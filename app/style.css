@@ -1,0 +1,152 @@
+/* TRUE FRIDAY — a Black Friday deal finder. Dark masthead, gold deal accent,
+   white cards, verdict badges that read at a glance. System fonts only. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f4f1ea;
+  color: #1c1a17;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.45;
+}
+
+a { color: #8a6d00; }
+a:hover { color: #5c4a00; }
+
+/* Masthead */
+.masthead { background: #141210; color: #f5f1e8; padding: 26px 20px 20px; }
+.masthead-inner { max-width: 1180px; margin: 0 auto; }
+.brand { margin: 0; font-size: 34px; font-weight: 900; letter-spacing: 2px; }
+.brand a { color: #ffc700; text-decoration: none; }
+.tagline { margin: 2px 0 12px; font-size: 17px; color: #d8d2c4; }
+.board-line { margin: 0 0 4px; font-size: 14px; color: #b9b2a2; }
+.board-stats { margin: 0; font-size: 14px; color: #e8e2d2; }
+.board-stats strong { color: #ffc700; }
+
+/* Controls */
+.controls { max-width: 1180px; margin: 0 auto; padding: 16px 20px 4px; }
+.controls-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+.search-box, .sort-box { font-size: 13px; font-weight: 700; color: #5c564a; }
+.search-box input {
+  display: block; margin-top: 4px; width: 340px; max-width: 80vw;
+  padding: 9px 12px; font-size: 15px; border: 2px solid #141210; border-radius: 6px;
+  background: #fff; color: #1c1a17;
+}
+.sort-box select {
+  display: block; margin-top: 4px; padding: 9px 10px; font-size: 15px;
+  border: 2px solid #141210; border-radius: 6px; background: #fff; color: #1c1a17;
+}
+.real-only {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 9px 12px; font-size: 14px; font-weight: 700;
+  border: 2px solid #141210; border-radius: 6px; background: #fff; cursor: pointer;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.chip {
+  padding: 6px 11px; font-size: 13px; font-weight: 600;
+  border: 1.5px solid #8d867a; border-radius: 999px; background: #fff;
+  color: #3d382f; cursor: pointer;
+}
+.chip:hover { border-color: #141210; }
+.chip.active { background: #141210; color: #ffc700; border-color: #141210; }
+.counter { margin: 12px 0 0; font-size: 14px; font-weight: 700; color: #5c564a; }
+
+/* Deal grid and cards */
+#app { max-width: 1180px; margin: 0 auto; padding: 14px 20px 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.card {
+  background: #fff; border: 1px solid #ddd6c8; border-radius: 10px;
+  padding: 14px 16px 12px; display: flex; flex-direction: column;
+}
+.card.skip { background: #efede8; }
+.tile {
+  height: 54px; border-radius: 8px; margin-bottom: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 900; letter-spacing: 1px; color: #fff;
+}
+.tile-audio { background: #5b4bc4; }
+.tile-tv { background: #0e7490; }
+.tile-laptops { background: #334155; }
+.tile-gaming { background: #9d174d; }
+.tile-home { background: #166534; }
+.tile-kitchen { background: #b45309; }
+.tile-smart-home { background: #155e75; }
+.tile-wearables { background: #7c2d12; }
+.tile-storage { background: #4d7c0f; }
+.tile-e-readers { background: #6d28d9; }
+.tile-monitors { background: #1e3a5f; }
+.tile-phones { background: #0f766e; }
+.tile-accessories { background: #92400e; }
+.card h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.3; }
+.card h3 a { color: #1c1a17; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.store-badge, .cat-badge {
+  font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+}
+.store-badge { background: #141210; color: #ffc700; }
+.cat-badge { background: #e7e2d6; color: #3d382f; }
+.price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.sale { font-size: 30px; font-weight: 900; color: #141210; }
+.was { font-size: 16px; color: #8d867a; }
+.off-badge {
+  font-size: 14px; font-weight: 900; padding: 2px 8px; border-radius: 6px;
+  background: #dcfce7; color: #166534;
+}
+.saved { font-size: 14px; font-weight: 700; color: #166534; }
+.verdict {
+  margin: 8px 0 6px; font-size: 13px; font-weight: 900; letter-spacing: 0.5px;
+  padding: 5px 9px; border-radius: 6px; display: inline-block;
+}
+.verdict-all-time-low { background: #ffc700; color: #141210; }
+.verdict-strong { background: #16a34a; color: #fff; }
+.verdict-fair { background: #2563eb; color: #fff; }
+.verdict-skip { background: #991b1b; color: #fff; }
+.checked-line { margin: 4px 0; font-size: 12.5px; color: #6b6455; }
+.evidence { margin: 4px 0 10px; font-size: 14px; }
+.card-actions { margin-top: auto; display: flex; gap: 10px; align-items: center; }
+.store-link {
+  display: inline-block; padding: 8px 14px; border-radius: 6px;
+  background: #141210; color: #ffc700; font-weight: 800; font-size: 14px;
+  text-decoration: none;
+}
+.store-link:hover { background: #000; color: #ffd923; }
+.detail-link { font-size: 14px; font-weight: 700; }
+.empty { font-size: 16px; padding: 24px 0; }
+
+/* Detail page */
+.detail { background: #fff; border: 1px solid #ddd6c8; border-radius: 10px; padding: 20px 22px; }
+.detail h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.25; }
+.detail .price-row { margin: 10px 0; }
+.detail .sale { font-size: 40px; }
+.back-link { display: inline-block; margin-bottom: 12px; font-weight: 700; }
+.detail h2 { margin: 18px 0 6px; font-size: 17px; }
+.detail p { margin: 6px 0; }
+.compare { border-collapse: collapse; margin: 6px 0; }
+.compare th, .compare td { border: 1px solid #ddd6c8; padding: 7px 12px; text-align: left; font-size: 14px; }
+.compare th { background: #f4f1ea; }
+.compare .winner { font-weight: 900; color: #166534; }
+
+/* Footer */
+.method { max-width: 1180px; margin: 0 auto; padding: 18px 20px 40px; }
+.method h2 { font-size: 16px; margin: 16px 0 4px; }
+.method p { margin: 4px 0; font-size: 14px; color: #3d382f; }
+.fineprint { color: #6b6455; font-size: 13px; }
+.noscript { font-size: 16px; padding: 20px 0; }
+
+/* A detail page hides the list controls, so the evidence, price history
+   and cross-store comparison fit in one viewport. */
+.detail-view .controls { display: none; }
+
+/* Phone */
+@media (max-width: 560px) {
+  .brand { font-size: 27px; }
+  .controls-row { flex-direction: column; align-items: stretch; }
+  .search-box { display: block; }
+  .search-box input { width: 100%; max-width: none; }
+  .sort-box select { width: 100%; }
+  .grid { grid-template-columns: 1fr; }
+  .sale { font-size: 27px; }
+  .detail h1 { font-size: 22px; }
+}

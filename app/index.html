@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRUE FRIDAY — Real Black Friday deals, checked today</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand"><a href="#/">TRUE FRIDAY</a></p>
+    <p class="tagline">Real deals, checked today.</p>
+    <p class="board-line">30 deals checked &middot; Updated 27 Nov 2026, 20:00 WIB &middot; Every price read at the store or in a deals source that names the store.</p>
+    <p class="board-stats"><strong>6 all-time lows</strong> &middot; 20 strong deals &middot; 1 fair deal &middot; 3 skip &mdash; not a deal</p>
+  </div>
+</header>
+<nav class="controls" aria-label="Find a deal">
+  <div class="controls-row">
+    <label class="search-box">Search
+      <input id="search" type="search" placeholder="Search deals, stores, categories&hellip;" autocomplete="off">
+    </label>
+    <label class="sort-box">Sort
+      <select id="sort">
+        <option value="best" selected>Best deal first</option>
+        <option value="pct">Biggest % off</option>
+        <option value="saved">Biggest $ saved</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+    <label class="real-only"><input id="real-only" type="checkbox"> Real deals only</label>
+  </div>
+  <div class="chips" id="category-chips" aria-label="Filter by category"></div>
+  <div class="chips" id="store-chips" aria-label="Filter by store"></div>
+  <div class="chips" id="discount-chips" aria-label="Filter by discount">
+    <button type="button" data-min-off="0" class="chip active">Any discount</button>
+    <button type="button" data-min-off="40" class="chip">&ge;40% off</button>
+    <button type="button" data-min-off="50" class="chip">&ge;50% off</button>
+  </div>
+  <p class="counter" id="counter">Showing 30 of 30 deals</p>
+</nav>
+<main id="app">
+  <noscript><p class="noscript">This deal finder needs JavaScript to search and filter. The deals are listed below once JavaScript runs.</p></noscript>
+</main>
+<footer class="method">
+  <h2>How a deal earns its badge</h2>
+  <p>Every price on this page was read on 27 Nov 2026 at the store named on the card, or in a deals source that names that store. A deal is <strong>ALL-TIME LOW</strong> only when no lower price was ever tracked for it; <strong>STRONG DEAL</strong> when the cut is deep off a list price that held for weeks; <strong>FAIR DEAL</strong> when the saving is real but modest; <strong>SKIP</strong> when the discount is routine or the item sells at list price. Prices change fast &mdash; re-check at the store before you buy.</p>
+  <h2>Sources checked today</h2>
+  <p>9to5Toys, 9to5Mac, Tom&rsquo;s Guide, TradingView / Benzinga, AppleInsider, The Gadgeteer, DealNews, iClarified, Digital Trends, MacObserver, Yahoo Shopping, TechRadar, Product Bible, The Verge, Best Buy&rsquo;s Black Friday release, iRobot.com, dyson.com.</p>
+  <p class="fineprint">TRUE FRIDAY is an independent deal finder. Store names are shown as plain text so shoppers know where each price was found. Prices in US dollars, checked 27 Nov 2026.</p>
+</footer>
+</body>
+</html>
